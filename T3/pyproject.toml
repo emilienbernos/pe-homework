@@ -1,0 +1,16 @@
+[project]
+name = "t3-bot"
+version = "0.1.0"
+description = "T3 – le cœur du Snake à deux, et un bot qui cherche son chemin"
+requires-python = ">=3.12"
+dependencies = ["pygame-ce>=2.5"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
