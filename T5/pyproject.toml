@@ -1,0 +1,7 @@
+[project]
+name = "t5-micrograd"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "micrograd>=0.1.0",
+]

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210"
+     role="img" aria-labelledby="titre description" font-family="DejaVu Sans, sans-serif">
+  <title id="titre">Effet de chaque poids sur le score pour x = 3 et y = 4</title>
+  <desc id="description">Le score de départ est 3. En augmentant seulement a de 1, il passe à 6.
+    En repartant du début et en augmentant seulement b de 1, il passe à 7. Le biais reste égal à 1.</desc>
+  <rect width="540" height="210" rx="12" fill="#f3f6fa"/>
+  <g fill="#20354b" font-size="16" text-anchor="middle">
+    <text x="144" y="30" font-style="italic">a</text>
+    <text x="188" y="30" font-style="italic">b</text>
+    <text x="232" y="30" font-style="italic">c</text>
+    <text x="284" y="30" text-anchor="start">Score pour (3, 4)</text>
+    <path d="M18 42H522 M262 13V196" stroke="#cfdae5"/>
+    <g text-anchor="start">
+      <text x="18" y="75">Départ</text>
+      <text x="18" y="128">a + 1</text>
+      <text x="18" y="181">b + 1</text>
+    </g>
+    <rect x="126" y="104" width="36" height="35" rx="6" fill="#c6eee6"/>
+    <rect x="170" y="157" width="36" height="35" rx="6" fill="#ffe2c4"/>
+    <text x="144" y="75">2</text><text x="188" y="75">−1</text><text x="232" y="75">1</text>
+    <text x="144" y="128" fill="#005a52" font-weight="bold">3</text>
+    <text x="188" y="128">−1</text><text x="232" y="128">1</text>
+    <text x="144" y="181">2</text>
+    <text x="188" y="181" fill="#833500" font-weight="bold">0</text><text x="232" y="181">1</text>
+    <path d="M284 55h84v28h-84z M284 108h84v28h-84z M284 161h84v28h-84z" fill="#365576"/>
+    <path d="M368 108h84v28h-84z" fill="#087666"/>
+    <path d="M368 161h112v28h-112z" fill="#ae480a"/>
+    <g fill="white" font-weight="bold">
+      <text x="326" y="75">3</text>
+      <text x="326" y="128">3</text><text x="410" y="128">+3</text>
+      <text x="326" y="181">3</text><text x="424" y="181">+4</text>
+    </g>
+    <text x="396" y="75">= 3</text>
+    <text x="480" y="128">= 6</text>
+    <text x="508" y="181">= 7</text>
+  </g>
+</svg>
